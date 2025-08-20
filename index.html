@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>OptiNova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <div class="logo">🚀 OptiNova</div>
+    <nav>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Bienvenue chez <span class="highlight">OptiNova</span> !</h1>
+    <p>Boostez votre PC avec nos packs ultra-performants</p>
+    <a href="https://discord.gg/6r3Uv8A392" class="btn"target="_blank" rel="noopener">
+      📅 Prendre rendez-vous
+    </a>
+  </main>
+
+<section class="stats">
+  <h2>📊 Nos chiffres clés</h2>
+  <div class="stats-grid">
+    <div class="stat-box">
+      <div class="stat-icon">📦</div>
+      <h3>Produits vendus</h3>
+      <p>+60</p>
+    </div>
+    <div class="stat-box">
+      <div class="stat-icon">👥</div>
+      <h3>Membres Discord</h3>
+      <p>670</p>
+    </div>
+    <div class="stat-box">
+      <div class="stat-icon">💬</div>
+      <h3>Avis reçus</h3>
+      <p>40</p>
+    </div>
+    <div class="stat-box">
+      <div class="stat-icon">⭐</div>
+      <h3>Note moyenne</h3>
+      <p>5.0</p>
+    </div>
+  </div>
+</section>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nos Packs OptiNova</title>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #0d0f18;
+      color: #e8ecf1;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1 { font-size: 28px; color: #aeeaff; margin-bottom: 24px; }
+    h2 { font-size: 22px; color: #9ad6ff; margin-bottom: 12px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #141a2b;
+      border: 1px solid #253153;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.25);
+    }
+    .card .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .card .title { font-weight: 800; font-size: 20px; }
+    .price {
+      font-size: 26px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #00ff99, #00e0ff);
+      -webkit-background-clip: text;
+      color: transparent;
+      margin: 6px 0 10px;
+    }
+    .desc { color: #bfc9da; font-size: 14px; margin-bottom: 12px; }
+    .cta { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      border: 1px solid #2a375f;
+      color: #dfe7ff;
+      background: #0f1730;
+      transition: transform .15s, box-shadow .15s, border-color .15s, background .15s;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 20px rgba(0,0,0,.25);
+      border-color: #35508f;
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, #00e0ff, #00ff99);
+      color: #041019;
+      border: none;
+    }
+    .btn.primary:hover {
+      box-shadow: 0 12px 28px rgba(0,240,255,.35);
+    }
+
+    .section {
+      margin-top: 50px;
+      padding: 18px;
+      background: #11172a;
+      border: 1px solid #222e52;
+      border-radius: 14px;
+      scroll-margin-top: 90px; /* si header fixe */
+    }
+    .section ul {
+      margin: 10px 0 0 18px;
+      color: #c7d4ea;
+    }
+    .reserve-block {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .reserve-block p {
+      margin: 0;
+      color: #bfc9da;
+      font-size: 15px;
+    }
+    .btn.discord {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      background: #5865F2;
+      color: white;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background .2s, transform .2s;
+    }
+    .btn.discord .icon {
+      width: 20px;
+      height: 20px;
+      filter: invert(1);
+    }
+    .btn.discord:hover {
+      background: #4752C4;
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Nos Packs</h1>
+
+    <div class="grid">
+      <!-- Pack Standard -->
+      <div class="card">
+        <div class="top">
+          <div class="title">Pack Standard</div>
+          <div class="price">15€</div>
+        </div>
+        <div class="desc">Optimisation rapide pour un boost immédiat et stable.</div>
+        <div class="cta">
+          <a href="#desc-standard" class="btn">En savoir plus</a>
+          <a href="#reservation" class="btn primary">Réserver</a>
+        </div>
+      </div>
+
+      <!-- Pack Premium -->
+      <div class="card">
+        <div class="top">
+          <div class="title">Pack Premium</div>
+          <div class="price">40€</div>
+        </div>
+        <div class="desc">Optimisation complète niveau pro, avec suivi.</div>
+        <div class="cta">
+          <a href="#desc-premium" class="btn">En savoir plus</a>
+          <a href="#reservation" class="btn primary">Réserver</a>
+        </div>
+      </div>
+
+      <!-- Pack Extrême -->
+      <div class="card">
+        <div class="top">
+          <div class="title">Pack Extrême</div>
+          <div class="price">55€–65€</div>
+        </div>
+        <div class="desc">
+          Pour compétiteurs, streamers et créateurs qui veulent repousser toutes les limites.
+        </div>
+        <div class="cta">
+          <a href="#desc-extreme" class="btn">En savoir plus</a>
+          <a href="#reservation" class="btn primary">Réserver</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Descriptions détaillées -->
+<div id="desc-standard" class="section">
+  <h2>Description — Pack Standard</h2>
+  <ul>
+    <li>Optimisation Regedit poussée (sécurisée)</li>
+    <li>Optimisation poussée de Windows (services, plan d’alimentation, registre système)</li>
+    <li>Tweaks équilibrés de tous les composants</li>
+    <li>Optimisation avancée des jeux (engine.ini, user settings, préconfigurations)</li>
+    <li>Optimisation avancée GPU/CPU</li>
+    <li>Mise à jour complète et propre de tous les drivers (GPU, chipset, périphériques)</li>
+    <li>Nettoyage avancé sans dé-bloat extrême (OneDrive, apps inutiles)</li>
+    <li>Désactivation des services inutiles non critiques</li>
+    <li>Ajustement des effets visuels pour privilégier la performance</li>
+    <li>Tweaks audio/USB pour améliorer la réactivité sans casser la compatibilité</li>
+    <li>Réduction légère du nombre de processus au démarrage</li>
+    <li>Désactivation des animations et transitions Windows</li>
+    <li>Optimisation du timer Windows pour une meilleure input latency</li>
+    <li>Synchronisation verticale et limites de FPS adaptées aux jeux pour réduire le stutter</li>
+    <li>Ajustement des paramètres réseau pour la stabilité (DNS, MTU, congestion control)</li>
+    <li>Monitoring de la stabilité et des températures avec des outils légers</li>
+  </ul>
+</div>
+
+<div id="desc-premium" class="section">
+  <h2>Description — Pack Premium</h2>
+  <ul>
+    <li>Optimisation regedit avancée</li>
+    <li>OS custom avancé</li>
+    <li>Tweaks avancés</li>
+    <li>Optimisation réseau avancée</li>
+    <li>Optimisation périphériques avancée</li>
+    <li>Optimisation OBS et Discord avancée</li>
+    <li>Optimisation jeux avancée</li>
+    <li>Suppression des services inutiles</li>
+    <li>Optimisation stockage avancée</li>
+    <li>Suppression et gestion des économies d’énergie</li>
+    <li>Paramètres avancés de votre écran</li>
+    <li>Optimisation des ports USB & microphone</li>
+    <li>Désactivation des options d’alimentation parasites</li>
+    <li>Tweaks spécifiques pour Fortnite & FiveM (engine.ini, user settings, etc.)</li>
+    <li>Optimisation du cache CPU</li>
+    <li>Boost de stabilité (FPS)</li>
+    <li>Réduction du jitter en jeu</li>
+    <li>Debloat avancé & nettoyage système complet, suppression des services Windows inutiles</li>
+    <li>Suppression des tâches planifiées & télémétrie Microsoft (si possible)</li>
+    <li>Nettoyage avancé du regedit + désactivation des apps en arrière-plan</li>
+    <li>Réduction du nombre de processus actifs au minimum vital (sans risques)</li>
+    <li>Installation propre de tous vos drivers, ou les plus optimaux</li>
+    <li>Nettoyage des mouchards</li>
+    <li>Augmentation de vos FPS en 0.2% et 1% low</li>
+    <li>Amélioration de la réactivité Windows</li>
+    <li>Paramètres de performance affinés</li>
+    <li>Préparation de la machine pour les charges lourdes ou les jeux exigeants</li>
+    <li>Accélération de l’accès disque</li>
+    <li>Réduction des micro-freezes</li>
+    <li>Suppression des indexations</li>
+    <li>Optimisation des paramètres de lecture/écriture</li>
+    <li>Meilleure prise en charge du polling rate</li>
+    <li>Désactivation des filtres de saisie inutiles</li>
+    <li>Réduction de la latence d’entrée (input delay)</li>
+    <li>Ajustement des options cachées de gestion CPU et GPU</li>
+    <li>Réduction du ping (pas beaucoup) et stabilisation du débit</li>
+    <li>Suppression des priorités système qui ralentissent la connexion</li>
+    <li>Optimisation du buffer TCP/UDP</li>
+    <li>Optimisation de la RAM</li>
+    <li>Optimisation extrême GPU/CPU</li>
+    <li>Désactivation de la virtualisation inutile (Hyper-V, VBS, etc.)</li>
+    <li>Configuration de la mémoire virtuelle pour éviter les accès disque inutiles</li>
+    <li>Optimisation des buffers audio (WASAPI, ASIO) si setup streaming/gaming</li>
+    <li>Désactivation des améliorations audio Windows</li>
+    <li>Optimisation du taux d’échantillonnage &amp; bit depth audio</li>
+    <li>Dépriorisation/suppression des overlays (GeForce Experience, Xbox Game Bar, Steam Overlay)</li>
+    <li>Optimisation power management</li>
+    <li>Réglage personnalisé des paramètres de diffusion OBS (x264, NVENC, lookahead, GPU priority)</li>
+    <li>Script de maintenance automatique</li>
+    <li>Surveillance automatisée</li>
+    <li>Désactivation de diagnostics automatiques Windows</li>
+    <li>Désactivation des core parking CPU</li>
+    <li>Réglages AVX</li>
+    <li>Priorisation du trafic de jeu via QoS (si routeur compatible)</li>
+    <li>Réduction du bufferbloat via réglage du MTU et CoDel/FQ</li>
+    <li>Nettoyage du DNS cache &amp; mise en place de DNS rapides (Cloudflare, Quad9)</li>
+    <li>Alignement des partitions SSD</li>
+    <li>Activation/désactivation du cache en écriture</li>
+    <li>Mise en place TRIM régulier</li>
+    <li>Désactivation de la compression NTFS</li>
+    <li>Remplacement de Windows Defender par une solution plus légère (voire aucune si offline)</li>
+    <li>Désactivation de SmartScreen, Application Reputation, etc.</li>
+    <li>Configuration stricte du pare-feu Windows avec règles personnalisées</li>
+    <li>Suppression des animations UI</li>
+    <li>Réduction de la résolution pour plus de perfs sur GPU bas de gamme</li>
+    <li>Gestion fine de LLC</li>
+  </ul>
+  <p>
+    Cette optimisation est au prix de 40€ alors qu’elle en vaut le triple, de loin la plus rentable en France,
+    et une des meilleures.
+  </p>
+</div>
+
+
+    <div id="desc-extreme" class="section">
+      <h2>Description — Pack Extrême</h2>
+      <ul>
+        <li>Nvidia + Intel : 55€</li>
+        <li>Nvidia + AMD   : 55€</li>
+        <li>AMD + Intel   : 65€</li>
+        <li>AMD + AMD     : 65€</li>
+      </ul>
+      <p>
+        Le Pack Extrême n’est pas conçu pour tout le monde. Si le Pack Premium à 40€ suffit
+        dans la majorité des cas, ce Pack Extrême est pour ceux qui veulent calibrer leur
+        machine au millimètre près pour la performance pure.
+      </p>
+      <ul>
+        <li>Optimisation BIOS avancée et sur-mesure</li>
+        <li>Windows reconstruit de A à Z, dépouillé et affûté</li>
+        <li>Overclocking intelligent (CPU, GPU, SSD, alim…)</li>
+        <li>Optimisation réseau et latence ultra-faible</li>
+        <li>Gestion thermique et énergétique poussée</li>
+        <li>Optimisations bas-niveau et calibrages invisibles</li>
+        <li>Tweaks sur mesure pour latence et stabilité FPS</li>
+        <li>Optimisation ResEdit avancée</li>
+        <li>Tout ce qu’il y a dans le pack précédent</li>
+        <li>Réglage précis de votre GPU et CPU</li>
+      </ul>
+      <p>⚡ Ce pack n’est pas un luxe, c’est une arme. ⚡</p>
+    </div>
+
+    <!-- Réservation + Discord -->
+    <div id="reservation" class="section">
+      <h2>Réserver</h2>
+      <div class="reserve-block">
+        <p>Pour réserver votre pack, rejoignez-nous sur Discord :</p>
+        <a href="https://discord.gg/6r3Uv8A392" class="btn discord">
+          <img
+            src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/discord.svg"
+            alt="Discord" class="icon" />
+          Rejoindre Discord
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
+<title>Graphique OptiNova</title>
+<style>
+  body {
+    background-color: #0d0d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+  }
+  h1 {
+    color: #00f0ff;
+  }
+  .chart-container {
+    width: 80%;
+    margin: auto;
+  }
+</style>
+<!-- CDN Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Performance Avant / Après OptiNova</h1>
+<div class="chart-container">
+  <canvas id="optiChart"></canvas>
+</div>
+
+<script>
+const ctx = document.getElementById('optiChart');
+
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['Non optimisé', 'Optimisé'],
+    datasets: [{
+      label: 'FPS Avant OptiNova',
+      data: [214, 665], // valeurs à ajuster
+      backgroundColor: ['#ff4d4d', '#00ff88']
+    },{
+      label: 'FPS Après OptiNova',
+      data: [424, 465], // valeurs à ajuster
+      backgroundColor: ['#ffb84d', '#0099ff']
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { labels: { color: 'white' } },
+      title: {
+        display: true,
+        text: '+56,7% de performance après optimisation OptiNova',
+        color: '#00f0ff',
+        font: { size: 18 }
+      }
+    },
+    scales: {
+      x: { ticks: { color: 'white' }, grid: { color: '#333' } },
+      y: { ticks: { color: 'white' }, grid: { color: '#333' } }
+    }
+  }
+});
+</script>
+
+</body>
+</html>
+
+
+<section class="engagements">
+  <h2>Nos engagements OptiNova</h2>
+  <div class="engagement">
+    <i class="icon">🚚</i>
+    <h3>LIVRAISON INSTANTANÉE</h3>
+    <p>Nous offrons une livraison instantanée pour tous nos produits afin de garantir la meilleure expérience à nos clients.</p>
+  </div>
+  <div class="engagement">
+    <i class="icon">🔒</i>
+    <h3>PAIEMENTS SÉCURISÉS</h3>
+    <p>Nous utilisons les dernières technologies pour garantir la sécurité de vos paiements et de vos données.</p>
+  </div>
+  <div class="engagement">
+    <i class="icon">⏰</i>
+    <h3>ASSISTANCE 24H/24 ET 7J/7</h3>
+    <p>Notre équipe est disponible 24h/24 et 7j/7 pour répondre à toutes vos questions ou résoudre vos problèmes.</p>
+  </div>
+</section>
+
+
+
+
+
+<!-- Exemple Tidio Chatbot -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>OptiNova Support</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("xoAfFXLDFU67c0puh"); // ← Remplace par ton vrai Public Key
+    })();
+  </script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Contact Support OptiNova 🚀</h1>
+    <p>Une question ? Remplis le formulaire ci-dessous et notre équipe te répondra rapidement.</p>
+
+    <form id="contact-form">
+      <input type="text" name="user_name" placeholder="Votre nom" required>
+      <input type="email" name="user_email" placeholder="Votre email" required>
+      <textarea name="message" placeholder="Votre question" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+
+    <p class="copy"
+  </div>
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      emailjs.sendForm('service_76yuyst', 'template_xxx', this)
+        .then(function() {
+          alert('✅ Message envoyé avec succès !');
+        }, function(error) {
+          alert('❌ Erreur : ' + JSON.stringify(error));
+        });
+    });
+  </script>
+
+</body>
+</html>
+
+<footer>
+  <p>© OptiNova 2025</p>
+</footer>
+</body>
+</html>
+
